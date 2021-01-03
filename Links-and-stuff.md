@@ -1,6 +1,6 @@
 Here's a quick quiz to test your ability to succeed at responsive web design:
 
-[link](https://www.rpacertified.com/javascript/02 second quiz.html)
+[link]('https://www.rpacertified.com/javascript/02 second quiz.html')
 
 [link](https://www.rpacertified.com/javascript/03 basic-boostrap-example.html)
 
