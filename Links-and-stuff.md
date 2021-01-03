@@ -12,4 +12,4 @@ Here's a quick quiz to test your ability to succeed at responsive web design:
 
 [link](https://www.rpacertified.com/javascript/07%20saas-variables-mixins.html)
 
-[link](https://www.rpacertified.com/javascript/08%20third quiz.html)
+[link](https://www.rpacertified.com/javascript/08%20third%20quiz.html)
