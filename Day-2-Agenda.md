@@ -1,3 +1,20 @@
+# It's Lab Time!
+
+Let's do a little but of lunch and lab.
+
+Let's jump into the JavaScript labs. (No disrespect to the fonts and text shadow labs intended.)
+
+## Tackle Labs 8 & 9:
+
+* Lab 8 - Intro to JavaScript
+* Lab 9 - Basic JavaScript Syntax
+
+Then, factor in an hour for lunch, and we'll return to talk about JavaScript Functions and Arrays at 2pm EST.
+
+
+
+
+
 Here's what we'll get up to today
 
 ## Startup Exercise
@@ -14,10 +31,10 @@ Do the [code scramble](https://github.com/cameronmcnz/javascript/wiki/Code-Scram
 
 # Lab time!!!
 
-Lab 8 - Intro to JavaScript
-Lab 9 - Basic JavaScript Syntax
-Lab 10 - JavaScript Functions
-Lab 11 - Arrays in JavaScript
+* Lab 8 - Intro to JavaScript
+* Lab 9 - Basic JavaScript Syntax
+* Lab 10 - JavaScript Functions
+* Lab 11 - Arrays in JavaScript
 
 Here's a web validation page:
 
