@@ -19,7 +19,9 @@ Lab 11 - Arrays in JavaScript
 
 Here's a web validation page:
 
-(web validatioN)[https://validator.w3.org/#validate_by_input]
+[web validation](https://validator.w3.org/#validate_by_input)
+
+[Pickering is Springfield](https://www.pickeringisspringfield.com)
 
 
 
