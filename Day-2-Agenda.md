@@ -1,4 +1,6 @@
-Here's what we'll get up to today:
+Here's what we'll get up to today
+
+## Startup Exercise
 
 Do the [code scramble](https://github.com/cameronmcnz/javascript/wiki/Code-Scramble!)
 
