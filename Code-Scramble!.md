@@ -23,6 +23,8 @@ There are actually two files that need to be put back together again:
 
 first scramble: https://github.com/jheguevara/java101/blob/master/shared_stuff/02%20first%20scramble.txt
 
+### Java Scramble
+
 This is more advanced and is Java based. No HTML or JavaScript.
 
 second scramble: https://github.com/jheguevara/java101/blob/master/shared_stuff/03%20second%20scramble.txt
