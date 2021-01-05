@@ -23,8 +23,11 @@ Here's a web validation page:
 
 [Pickering is Springfield](https://www.pickeringisspringfield.com)
 
+# Phone Number
 
+Here's my phone number if my connection fails or we get disconnected:
 
+289 314 5715
 
 
 
