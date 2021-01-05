@@ -4,8 +4,6 @@ Here's what we'll get up to today
 
 Do the [code scramble](https://github.com/cameronmcnz/javascript/wiki/Code-Scramble!)
 
-Day 1 Overview - Redesigning Pickering is Springfield
-
 # Jump into JavaScript!
 
 * Ch 9 - Introduction to JavaScript
