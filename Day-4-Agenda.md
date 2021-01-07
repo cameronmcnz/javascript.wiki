@@ -2,6 +2,15 @@ Welcome to Day 4!
 
 ## CSS Layouts and Pickering is Springfield/Roshambo
 
+Let's improve our RPS application by making it responsive and adding some DOM manipulation.
+
+Here's the site as it stands:
+
+https://cameronmcnz.github.io/javascript/rps.html
+
+And here's the code if you'd like to play along:
+
+https://raw.githubusercontent.com/cameronmcnz/javascript/main/rps.html
 
 # Jump into JQuery!
 
