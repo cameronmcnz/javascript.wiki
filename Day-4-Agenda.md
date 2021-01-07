@@ -14,11 +14,11 @@ Welcome to Day 4!
 
 # Lab time!!!
 
-Lab 23 - Responsive Layout
-Lab 24 - Orientation Responsivness
-Lab 19 - Build a Slide Show Viewer
-Lab 20 - Build a Drag and Drop Application
-Lab 21 - Develop a Simple Plugin
+* Lab 23 - Responsive Layout
+* Lab 24 - Orientation Responsivness
+* Lab 19 - Build a Slide Show Viewer
+* Lab 20 - Build a Drag and Drop Application
+* Lab 21 - Develop a Simple Plugin
 
 
 
