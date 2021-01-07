@@ -17,20 +17,18 @@ https://raw.githubusercontent.com/cameronmcnz/javascript/main/rps.html
 * Ch 25 - Introduction to Responsive Web Design
 * Ch 26 - CSS 3 and Responsive Web Design
 * Ch 27 - Responsive Web Page Layout 
-* Ch 23 - Animations and Effects with jQueryUI
+* Ch 28 - Responsive Images
 * Ch 22 - Parsing JSON
 * Ch 24 - Plugins
 
 # Lab time!!!
 
+* Lab 22 - Media Queries and Responsive Design
 * Lab 23 - Responsive Layout
 * Lab 24 - Orientation Responsivness
-* Lab 19 - Build a Slide Show Viewer
-* Lab 20 - Build a Drag and Drop Application
+* Lab 25 - Responsive Images
+* Lab 26 - Picture Fill
 * Lab 21 - Develop a Simple Plugin
-
-
-
 
 
 Here's a web validation page:
