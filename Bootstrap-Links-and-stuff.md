@@ -4,6 +4,8 @@ Here's a quick quiz to test your ability to succeed at responsive web design:
 
 [Bootstrap Components](https://getbootstrap.com/docs/5.0/getting-started/introduction/)
 
+[JQuery UI](https://jqueryui.com/droppable/)
+
 [Bootstrap Icons](https://icons.getbootstrap.com/)
 
 [Container vs fluid layouts](https://www.rpacertified.com/javascript/03%20basic-boostrap-example.html)
