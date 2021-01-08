@@ -142,3 +142,51 @@ playRoshambo = function(clientGesture){
 
 
 ````
+## Rows
+
+Add content that should display in a common row with row tags:
+
+`<div class="row">`
+
+## Layouts
+
+Add customized classes to stylize the aside and section elements:
+
+`class="aside aside-nav d-none d-md-block col-sm-1 col-md-2 col-lg-3 col-xl-4"`
+
+
+## Navigation
+
+Here's some navigation to add to the page:
+
+````
+<nav class="navbar navbar-expand-lg navbar-light  bg-light">
+ <button class="navbar-toggler" type="button" data-toggle="collapse" data-target="#navbarNavDropdown">
+   <span class="navbar-toggler-icon"></span>
+   </button>
+   <div class="collapse navbar-collapse" id="navbarNavDropdown">
+	  <ul class="navbar-nav ml-auto">
+		 <li class="nav-item active">
+			<a class="nav-link" href="https://www.pickeringisspringfield.com">
+			Home</a>
+		 </li>
+	  </ul>
+   </div>
+</nav>
+````
+
+## Header
+
+Add an image to the header and refresh the page:
+
+`<img src="https://pickeringisspringfield.com/images/banner.gif" class="img-fluid"/>`
+
+Add the following class to make the image responsive:
+
+`<img src="https://pickeringisspringfield.com/images/banner.gif" class="img-fluid"/>`
+
+
+
+
+
+
