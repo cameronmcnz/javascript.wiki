@@ -21,7 +21,7 @@ After we do an introduction to Bootstrap, I'd like to enhance our Pickering is S
 * Ch 23 - Animations and Effects with jQueryUI
 * Ch 30 - Bootstrap Extras
 
-# Lab time!!!
+# Afternoon Lab time!!!
 
 * Lab 27 - Getting Started with Bootstrap
 * Lab 20 - Build a Drag and Drop Application
