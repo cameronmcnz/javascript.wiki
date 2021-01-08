@@ -179,7 +179,7 @@ Here's some navigation to add to the page:
 
 Add an image to the header and refresh the page:
 
-`<img src="https://pickeringisspringfield.com/images/banner.gif" class="img-fluid"/>`
+`<img src="https://pickeringisspringfield.com/images/banner.gif"/>`
 
 Add the following class to make the image responsive:
 
