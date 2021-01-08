@@ -1,6 +1,6 @@
 Here's a quick quiz to test your ability to succeed at responsive web design:
 
-
+[Create and Customize Bootstrap](https://getbootstrap.com/docs/3.4/customize/)
 
 [Container vs fluid layouts](https://www.rpacertified.com/javascript/03%20basic-boostrap-example.html)
 
